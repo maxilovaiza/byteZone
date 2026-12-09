@@ -1,52 +1,116 @@
-import { useState } from "react";
-import CartWidget from "../CartWidget/CartWidget.jsx";
+import {
+  Navbar,
+  Nav,
+  Container,
+  Form,
+  Button,
+  Badge,
+  NavDropdown,
+  InputGroup,
+} from "react-bootstrap";
 
-function Navbar() {
-  const [cantidadCarrito, setCantidadCarrito] = useState(5);
+import { BsCart3, BsSearch, BsPerson, BsHouse } from "react-icons/bs";
+
+import logo from "../../assets/bytezone-logo-original.png";
+import "./Navbar.css";
+
+function NavbarByteZone({ cartCount = 5 }) {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div className="container">
-        <a className="navbar-brand" href="/">
-          ByteZone
-        </a>
+    <Navbar expand="lg" className="navbar-bytezone" variant="dark">
+      <Container className="navbar-container">
+        <div className="navbar-top">
+          <Navbar.Brand href="/" className="navbar-brand">
+            <img src={logo} alt="ByteZone" className="logo" />
+          </Navbar.Brand>
 
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
+          <Form className="search-box">
+            <InputGroup>
+              <Form.Control
+                type="search"
+                placeholder="Buscar productos..."
+                aria-label="Buscar productos"
+              />
 
-        <div className="collapse navbar-collapse" id="navbarNav">
-          <ul className="navbar-nav ms-auto">
-            <li className="nav-item">
-              <a className="nav-link active" href="/">
-                Inicio
-              </a>
-            </li>
+              <Button className="search-btn" aria-label="Buscar">
+                <BsSearch />
+              </Button>
+            </InputGroup>
+          </Form>
 
-            <li className="nav-item">
-              <a className="nav-link" href="/nosotros">
-                Catalogo
-              </a>
-            </li>
+          <div className="navbar-actions">
+            <Button
+              className="cart-btn"
+              aria-label={`Carrito, ${cartCount} productos`}
+            >
+              <BsCart3 size={23} />
 
-            <li className="nav-item">
-              <a className="nav-link" href="/contacto">
-                Contacto
-              </a>
-            </li>
-            <CartWidget cantidadCarrito={cantidadCarrito} />
-          </ul>
+              <Badge className="cart-count-badge">{cartCount}</Badge>
+            </Button>
+          </div>
+
+          <Navbar.Toggle aria-controls="navbar-categories" />
         </div>
-      </div>
-    </nav>
+
+        <Navbar.Collapse id="navbar-categories">
+          <Nav className="categories-nav">
+            <Nav.Link href="/">Inicio</Nav.Link>
+
+            <NavDropdown title="Teclados" id="dropdown-teclados">
+              <NavDropdown.Item href="/teclados/atk">ATK</NavDropdown.Item>
+
+              <NavDropdown.Item href="/teclados/irok">IROK</NavDropdown.Item>
+
+              <NavDropdown.Item href="/teclados/gravastar">
+                GRAVASTAR
+              </NavDropdown.Item>
+
+              <NavDropdown.Divider />
+
+              <NavDropdown.Item href="/teclados">
+                Ver todos los teclados
+              </NavDropdown.Item>
+            </NavDropdown>
+
+            <NavDropdown title="Mouse" id="dropdown-mouse">
+              <NavDropdown.Item href="/mouse/atk">ATK</NavDropdown.Item>
+
+              <NavDropdown.Item href="/mouse/lamzu">LAMZU</NavDropdown.Item>
+
+              <NavDropdown.Item href="/mouse/wlmouse">WLMOUSE</NavDropdown.Item>
+
+              <NavDropdown.Divider />
+
+              <NavDropdown.Item href="/mouse">
+                Ver todos los mouse
+              </NavDropdown.Item>
+            </NavDropdown>
+
+            <NavDropdown title="Mousepads" id="dropdown-mousepads">
+              <NavDropdown.Item href="/mousepads/atk">ATK</NavDropdown.Item>
+
+              <NavDropdown.Item href="/mousepads/pulsar">
+                PULSAR
+              </NavDropdown.Item>
+
+              <NavDropdown.Item href="/mousepads/esptiger">
+                ESP TIGER
+              </NavDropdown.Item>
+
+              <NavDropdown.Divider />
+
+              <NavDropdown.Item href="/mousepads">
+                Ver todos los mousepads
+              </NavDropdown.Item>
+            </NavDropdown>
+
+            <Nav.Link href="/auriculares">Auriculares</Nav.Link>
+
+            <Nav.Link href="/ofertas">Ofertas</Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
   );
 }
 
-export default Navbar;
+export default NavbarByteZone;

@@ -1,13 +1,13 @@
 import "./App.css";
 import ItemListContainer from "./components/ItemListContainer/ItemListContainer.jsx";
-import Navbar from "./components/Navbar/Navbar.jsx";
+import NavbarMain from "./components/Navbar/Navbar.jsx";
 function App() {
   return (
     <>
-      <Navbar />
+      <NavbarMain />
       <ItemListContainer
         titulo="¡Bienvenido a nuestra tienda!"
-        mensaje="Descubrí todos nuestros productos y encontrá lo que estás buscando. Disfrutá de una experiencia de compra fácil, rápida y segura."
+        greeting="Descubrí todos nuestros productos y encontrá lo que estás buscando. Disfrutá de una experiencia de compra fácil, rápida y segura."
       />
     </>
   );

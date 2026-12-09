@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-labelledby="title desc">
+  <title id="title">ByteZone</title>
+  <desc id="desc">ByteZone gaming peripherals logo in white and electric cyan.</desc>
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#19e8f5"/>
+      <stop offset="1" stop-color="#087bff"/>
+    </linearGradient>
+  </defs>
+  <!-- Compact headset-inspired B mark -->
+  <path d="M10 34V29a23 23 0 0 1 46 0v5" fill="none" stroke="#f7fbff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 34v-5a19 19 0 0 1 38 0v5" fill="none" stroke="url(#cyan)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M8 33h9v19H8a5 5 0 0 1-5-5V38a5 5 0 0 1 5-5Z" fill="url(#cyan)"/>
+  <path d="M49 33h9a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-9Z" fill="#f7fbff"/>
+  <path d="M21 18h25c8 0 13 4 13 11 0 5-3 8-7 10 6 2 9 6 9 12 0 8-6 13-15 13H21V18Zm12 10v8h11c3 0 5-1 5-4s-2-4-5-4H33Zm0 17v9h13c3 0 5-2 5-5s-2-4-5-4H33Z" fill="#f7fbff"/>
+  <path d="M17 62c10 4 25 5 39 0" fill="none" stroke="url(#cyan)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Wordmark -->
+  <text x="78" y="49" fill="#f7fbff" font-family="Arial, Helvetica, sans-serif" font-size="39" font-style="italic" font-weight="800" letter-spacing="-1.8">Byte</text>
+  <text x="166" y="49" fill="url(#cyan)" font-family="Arial, Helvetica, sans-serif" font-size="39" font-style="italic" font-weight="800" letter-spacing="-1.8">Zone</text>
+  <path d="M80 58h224" stroke="url(#cyan)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

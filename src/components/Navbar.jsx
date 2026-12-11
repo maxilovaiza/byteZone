@@ -9,9 +9,9 @@ import {
   InputGroup,
 } from "react-bootstrap";
 
-import { BsCart3, BsSearch, BsPerson, BsHouse } from "react-icons/bs";
+import { BsCart3, BsSearch } from "react-icons/bs";
 
-import logo from "../../assets/bytezone-logo-original.png";
+import logo from "../assets/bytezone-logo-original.png";
 import "./Navbar.css";
 
 function NavbarByteZone({ cartCount = 5 }) {
